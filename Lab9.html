@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Лабораторная работа № 9</title>
+  <style>
+    body { font-family: sans-serif; max-width: 900px; margin: 0 auto; padding: 16px; line-height: 1.5; }
+    .scroll { overflow-x: auto; }
+    table { border-collapse: collapse; font-size: 14px; }
+    th, td { border: 1px solid #ccc; padding: 4px 8px; }
+    form { display: grid; gap: 10px; max-width: 420px; }
+    input, select, textarea, button { font: inherit; padding: 8px; width: 100%; box-sizing: border-box; }
+  </style>
+</head>
+<body>
+  <h1>Асинхронный JavaScript</h1>
+  <p>Результаты заданий 1 и 2 смотрите в консоли (F12).</p>
+
+  <h2>Курсы валют Беларусбанка, Минск</h2>
+  <p id="status">Загрузка...</p>
+  <div class="scroll"><table id="rates"></table></div>
+
+  <h2>Обратная связь</h2>
+  <!-- Замените YOUR_FORM_ID на ID своей формы -->
+  <form action="https://forminit.com/f/YOUR_FORM_ID" method="POST">
+    <label>Имя <input type="text" name="fi-sender-fullName" required></label>
+    <label>Email <input type="email" name="fi-sender-email" required></label>
+    <label>Оценка
+      <select name="fi-rating-score" required>
+        <option value="5">5</option>
+        <option value="4">4</option>
+        <option value="3">3</option>
+        <option value="2">2</option>
+        <option value="1">1</option>
+      </select>
+    </label>
+    <label>Отзыв <textarea name="fi-text-message" rows="4" required></textarea></label>
+    <button type="submit">Отправить</button>
+  </form>
+
+  <script src="lab.js"></script>
+</body>
+</html>
